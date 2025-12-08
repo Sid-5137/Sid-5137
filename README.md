@@ -3,7 +3,7 @@
 
 I work at the intersection of machine learning, deep learning, audio/vision systems. My background includes modern AI system design, with a focus on building practical, scalable, and real-world deployable solutions. My current interests include reinforcement learning, generative modeling, multimodal AI, and perception systems for accessibility and robotics.
 
-I also contribute to applied research, including published work in computational neuroscience and analytics.
+I also contribute to applied research, including published work in Audio AI
 
 ## Research Publication
 
