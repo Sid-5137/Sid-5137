@@ -1,38 +1,51 @@
-# Siddhartha Mallavolu  
-### Applied Scientist / AI Research Engineer
+# Siddhartha Mallavolu
 
-I work at the intersection of machine learning, deep learning, audio/vision systems. My background includes modern AI system design, with a focus on building practical, scalable, and real-world deployable solutions. My current interests include reinforcement learning, generative modeling, multimodal AI, and perception systems for accessibility and robotics.
+Machine learning engineer for vision, audio and LLM apps. I graduated from VIT Chennai in 2026 and I am looking for a machine learning or AI engineering role anywhere in India, or remote.
 
-I also contribute to applied research, including published work in Audio AI
+**Portfolio: [sid-5137.github.io](https://sid-5137.github.io/)**
 
-## Research Publication
+[![My portfolio, styled like a 1984 Macintosh desktop](portfolio.png)](https://sid-5137.github.io/)
 
-**Mallavolu S., et al.**  
-“Audio-visual source separation with localization and individual control.”  
-PLOS ONE, 2025.  
+## Projects
 
-DOI: [https://doi.org/10.1371/journal.pone.0321856](https://doi.org/10.1371/journal.pone.0321856)
+**Computer vision**
 
-## Languages & Tools
+- [EdgeLite-MTAN](https://sid-5137.github.io/projects/edgelite.html): labels a street scene and estimates its depth in one pass ([code](https://github.com/Sid-5137/Edgelite-MTAN))
+- [Fetal head landmarks](https://sid-5137.github.io/projects/fetal.html): finds the measuring points on ultrasound images ([code](https://github.com/Sid-5137/Fetal-Head-Landmark-Detection-and-Segmentation))
+- [Lung cancer classification](https://sid-5137.github.io/projects/lung.html): sorts CT images into normal, benign or malignant ([code](https://github.com/Sid-5137/Lung-Cancer-Detection))
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/LangChain-111111?style=flat&logo=LangChain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Vector%20DBs-4169E1?style=flat&logo=postgresql&logoColor=white" alt="Vector Databases"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+**Audio and speech**
 
-## Connect with Me
+- [BandMamba-Light](https://sid-5137.github.io/projects/bandmamba.html): splits a song into vocals, drums, bass and other ([code](https://github.com/Sid-5137/MSS-BandMamba-Lite))
+- [Audio-visual speech separation](https://sid-5137.github.io/projects/separation.html): gives each speaker in a video their own volume control
+- [AI Speech Translator](https://sid-5137.github.io/projects/translator.html): turns speech in one language into speech in another ([demo](https://huggingface.co/spaces/SidML/AI-Speech-Translator))
 
-- LinkedIn: https://www.linkedin.com/in/siddhartha-mallavolu-545292270  
-- Email: sidmallaofficial@gmail.com  
+**LLM applications**
+
+- [Clinical document agent](https://sid-5137.github.io/projects/clinical.html): explains lab reports using approved sources only
+- [Company Secretary Desk](https://sid-5137.github.io/projects/secretary.html): checks board minutes against Indian company law
+- [QA Agent](https://sid-5137.github.io/projects/qa.html): turns project documents into browser tests ([code](https://github.com/Sid-5137/QA-Agent-for-Test-Case-and-Script-Generation))
+- [JobPilot](https://sid-5137.github.io/projects/jobpilot.html): collects job openings and tailors a résumé to each
+- [Saajhi](https://sid-5137.github.io/projects/saajhi.html): a voice co-founder for women entrepreneurs, by WhatsApp and phone (design only)
+
+**Systems and foundations**
+
+- [PulseCheck](https://sid-5137.github.io/projects/pulsecheck.html): watches websites and sends an alert when one goes down
+- [Network anomaly detection](https://sid-5137.github.io/projects/anomaly.html): flags attacks in network traffic and explains why ([code](https://github.com/Sid-5137/Anomaly-Detection-System-In-Network-Traffic))
+- [Neural networks from scratch](https://sid-5137.github.io/projects/scratch.html): rebuilds the classic networks layer by layer ([code](https://github.com/Sid-5137/DL-Architectures))
+
+## Research
+
+**Audio-visual source separation with localization and individual control**, PLOS ONE, 2025. [Read the paper](https://doi.org/10.1371/journal.pone.0321856)
+
+## Open source
+
+[A merged fix in Keras](https://github.com/keras-team/keras/pull/23535): on PyTorch, six operations such as sum and max ignored the keepdims option when they reduced a whole tensor.
+
+## Tools
+
+Python, PyTorch, TensorFlow, ONNX, LangGraph, LangChain, FastAPI, Django, Flask, React, Docker, PostgreSQL, C++
+
+## Contact
+
+[Email](mailto:sidmallaofficial@gmail.com) or [LinkedIn](https://www.linkedin.com/in/siddhartha-mallavolu-545292270/)
