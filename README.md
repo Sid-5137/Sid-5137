@@ -35,5 +35,5 @@ DOI: [https://doi.org/10.1371/journal.pone.0321856](https://doi.org/10.1371/jour
 ## Connect with Me
 
 - Portfolio: https://sid-5137.github.io/  
-- LinkedIn: https://www.linkedin.com/in/siddhartha-mallavolu-545292270  
+- LinkedIn: https://www.linkedin.com/in/siddhartha-mallavolu-545292270
 - Email: sidmallaofficial@gmail.com  
